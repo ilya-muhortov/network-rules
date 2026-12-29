@@ -1,0 +1,157 @@
+# Сборка из тематических списков Surge. Обновить командой python3 scripts/build-surge-all.py
+
+# ai.list
+DOMAIN-SUFFIX,kimi.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,anthropic.com
+
+# Домены ChatGPT и Claude
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+
+# Чаты, поиск и ассистенты
+DOMAIN-SUFFIX,copilot.com
+DOMAIN,copilot.microsoft.com
+DOMAIN-SUFFIX,character.ai
+DOMAIN-SUFFIX,deepseek.com
+DOMAIN-SUFFIX,genspark.ai
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,minimax.io
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,perplexity.ai
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,qwen.ai
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,z.ai
+
+# Инструменты разработки
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,codeium.com
+DOMAIN-SUFFIX,devin.ai
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,v0.app
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,windsurf.com
+
+# API и платформы моделей
+DOMAIN-SUFFIX,maas.aliyuncs.com
+DOMAIN-SUFFIX,cerebras.ai
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,deepinfra.com
+DOMAIN-SUFFIX,fireworks.ai
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,replicate.delivery
+DOMAIN-SUFFIX,together.ai
+
+# Генерация изображений, видео и звука
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,fal.ai
+DOMAIN-SUFFIX,fal.run
+DOMAIN-SUFFIX,ideogram.ai
+DOMAIN-SUFFIX,krea.ai
+DOMAIN-SUFFIX,leonardo.ai
+DOMAIN-SUFFIX,lumalabs.ai
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,pika.art
+DOMAIN-SUFFIX,recraft.ai
+DOMAIN-SUFFIX,runway.com
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,udio.com
+
+# cad.list
+DOMAIN-SUFFIX,autodesk.com
+DOMAIN-SUFFIX,autodesk.net
+
+# development.list
+DOMAIN-SUFFIX,jetbrains.com
+DOMAIN-SUFFIX,datadoghq.com
+DOMAIN-SUFFIX,godotengine.org
+DOMAIN-SUFFIX,streamlit.io
+DOMAIN-SUFFIX,radix-ui.com
+DOMAIN-SUFFIX,tremor.so
+DOMAIN,daisyui.com
+DOMAIN-SUFFIX,djangopackages.org
+DOMAIN-SUFFIX,django-ninja.dev
+
+# google.list
+# Сервисы Google
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN-SUFFIX,doubleclick.net
+DOMAIN-SUFFIX,content-autofill.googleapis.com
+DOMAIN-SUFFIX,drivefrontend-pa.googleapis.com
+
+# Gemini, NotebookLM и Google AI Studio
+DOMAIN,gemini.google.com
+DOMAIN,notebook.google.com
+DOMAIN,notebooklm.google.com
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN,generativelanguage.googleapis.com
+
+# YouTube
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,ggpht.com
+
+# hosting.list
+DOMAIN-SUFFIX,vultr.com
+DOMAIN-SUFFIX,ionos.com
+DOMAIN-SUFFIX,contabo.com
+DOMAIN-SUFFIX,ishosting.com
+
+# payments.list
+DOMAIN-SUFFIX,stripecdn.com
+DOMAIN-SUFFIX,stripe.network
+DOMAIN-SUFFIX,stripe.com
+
+# services.list
+DOMAIN-SUFFIX,orca.dev
+DOMAIN-SUFFIX,cloudfront.net
+DOMAIN-SUFFIX,cbtkyrgyzstan.com
+DOMAIN-SUFFIX,seafile.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,hubspot.com
+DOMAIN-SUFFIX,cpcdp.com
+DOMAIN-SUFFIX,omtrdc.net
+DOMAIN-SUFFIX,quizlet.com
+
+# travel.list
+DOMAIN-SUFFIX,booking.com
+DOMAIN-SUFFIX,airbnb.com
+
+# applications.list
+PROCESS-NAME,/Applications/AnyDesk.app/
+PROCESS-NAME,/Applications/ChatGPT.app/
+PROCESS-NAME,/*/Claude.app/*
+PROCESS-NAME,/*/claude.app/*
+PROCESS-NAME,*claude*
+PROCESS-NAME,*Claude*
+PROCESS-NAME,/*/.claude/*
+PROCESS-NAME,*codex*
+PROCESS-NAME,*Codex*
+PROCESS-NAME,/*/.codex/*
+PROCESS-NAME,/Applications/Cursor.app/
+PROCESS-NAME,/*/junie.app/*
+PROCESS-NAME,/Applications/PyCharm.app/
+PROCESS-NAME,/Applications/Telegram.app/
+PROCESS-NAME,/opt/homebrew/Cellar/lima/*/bin/limactl
+PROCESS-NAME,/Applications/Antigravity.app/
+PROCESS-NAME,/Applications/Discord.app/
+PROCESS-NAME,/*/Autodesk Fusion.app/*
+PROCESS-NAME,/Applications/Firefox.app/

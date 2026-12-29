@@ -1,0 +1,37 @@
+version: '3'
+
+tasks:
+  build:
+    desc: Собрать surge/all.list из доменов и правил приложений
+    cmds:
+      - python3 scripts/build-surge-all.py
+
+  check:
+    desc: Проверить актуальность surge/all.list без перезаписи
+    cmds:
+      - python3 scripts/build-surge-all.py --check
+
+  push:
+    desc: Собрать правила, создать коммит и отправить main в origin
+    interactive: true
+    silent: true
+    env:
+      COMMIT_MESSAGE: '{{.MSG | default "Update network rules"}}'
+    preconditions:
+      - sh: test "$(git branch --show-current)" = main
+        msg: Для публикации переключитесь на ветку main.
+      - sh: git remote get-url origin >/dev/null
+        msg: Настройте удалённый репозиторий origin.
+    cmds:
+      - task: build
+      - |
+        set -eu
+        set -- ':(glob)domains/*.list' surge/application.list surge/all.list \
+          mikrotik/sync-via-proxy.rsc \
+          scripts/build-surge-all.py Taskfile.yml README.md .gitignore
+        git add -A -- "$@"
+        changes=$(git diff --cached --name-only -- "$@")
+        if [ -n "$changes" ]; then
+          git commit --only -m "$COMMIT_MESSAGE" -- "$@"
+        fi
+      - git push --set-upstream origin main

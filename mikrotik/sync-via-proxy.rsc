@@ -2,7 +2,7 @@
 /system/script/add name=sync-via-proxy policy=read,write,test source={
     # Set baseUrl to "" to use the same paths in Files on the router.
     :local baseUrl "https://raw.githubusercontent.com/ilya-muhortov/network-rules/main/"
-    :local ruleFiles {"domains/ai.list";"domains/cad.list";"domains/development.list";"domains/google.list";"domains/hosting.list";"domains/payments.list";"domains/services.list";"domains/travel.list";"mikrotik/extra.list"}
+    :local ruleFiles {"domains/ai.list";"domains/cad.list";"domains/development.list";"domains/extra.list";"domains/google.list";"domains/hosting.list";"domains/payments.list";"domains/services.list";"domains/travel.list"}
     :local syncTag "github:via-proxy"
 
     :if ([/system/script/job/print count-only as-value where script=[:jobname]] > 1) do={
@@ -28,17 +28,17 @@
         :local countBefore [:len $wanted]
         :local rows [:deserialize from=dsv delimiter="," options=dsv.plain value=[:tolf $payload]]
         :foreach row in=$rows do={
-            :local ruleType [:tostr ($row->0)]
-            :if (([:pick $ruleType 0 1] != "#") and (([:len $ruleType] > 0) or ([:len $row] > 1))) do={
-                :if (([:len $row] != 2) or (($ruleType != "DOMAIN") and ($ruleType != "DOMAIN-SUFFIX"))) do={
-                    :error ("Invalid rule in " . $ruleFile . ": " . $ruleType)
-                }
-                :local hostName [:tostr ($row->1)]
+            :local hostName [:tostr ($row->0)]
+            :if (([:pick $hostName 0 1] != "#") and (([:len $hostName] > 0) or ([:len $row] > 1))) do={
+                :if ([:len $row] != 1) do={ :error ("Expected one domain per line in " . $ruleFile) }
+                # example.com includes subdomains. =example.com matches just the host.
+                :local includeSubs ([:pick $hostName 0 1] != "=")
+                :if (!$includeSubs) do={ :set hostName [:pick $hostName 1 [:len $hostName]] }
                 :if (([:len $hostName] > 253) or !($hostName ~ "^([a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?[.])+[a-z]([a-z0-9-]{0,61}[a-z0-9])?\$")) do={
                     :error ("Invalid domain in " . $ruleFile . ": " . $hostName)
                 }
                 :if ([:typeof ($wanted->$hostName)] != "nothing") do={ :error ("Duplicate domain: " . $hostName) }
-                :set ($wanted->$hostName) $ruleType
+                :set ($wanted->$hostName) $includeSubs
             }
         }
         :if ([:len $wanted] = $countBefore) do={ :error ("Empty list: " . $ruleFile) }
@@ -48,8 +48,7 @@
     :local changedCount 0
     :local removedCount 0
     :local skippedCount 0
-    :foreach proxyDomain,ruleType in=$wanted do={
-        :local includeSubs ($ruleType = "DOMAIN-SUFFIX")
+    :foreach proxyDomain,includeSubs in=$wanted do={
         :local existingIds [/ip/dns/static/find where name=$proxyDomain]
         :if ([:len $existingIds] = 0) do={
             /ip/dns/static/add name=$proxyDomain type=FWD match-subdomain=$includeSubs \

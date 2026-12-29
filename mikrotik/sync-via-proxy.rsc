@@ -2,7 +2,7 @@
 /system/script/add name=sync-via-proxy policy=read,write,test source={
     # Set baseUrl to "" to use the same paths in Files on the router.
     :local baseUrl "https://raw.githubusercontent.com/ilya-muhortov/network-rules/main/"
-    :local ruleFiles {"surge/ai.list";"surge/cad.list";"surge/development.list";"surge/google.list";"surge/hosting.list";"surge/payments.list";"surge/services.list";"surge/travel.list";"mikrotik/extra.list"}
+    :local ruleFiles {"domains/ai.list";"domains/cad.list";"domains/development.list";"domains/google.list";"domains/hosting.list";"domains/payments.list";"domains/services.list";"domains/travel.list";"mikrotik/extra.list"}
     :local syncTag "github:via-proxy"
 
     :if ([/system/script/job/print count-only as-value where script=[:jobname]] > 1) do={

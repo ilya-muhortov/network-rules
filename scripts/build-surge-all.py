@@ -4,20 +4,19 @@ import argparse
 from pathlib import Path
 
 
-surge = Path(__file__).resolve().parents[1] / "surge"
-output = surge / "all.list"
+root = Path(__file__).resolve().parents[1]
+output = root / "surge/all.list"
 
 
 def build():
-    # Keep application rules last, as in the individual RULE-SET example.
-    sources = sorted(
-        (path for path in surge.glob("*.list") if path != output),
-        key=lambda path: (path.name == "applications.list", path.name),
-    )
-    sections = ["# Сборка из тематических списков Surge. Обновить командой python3 scripts/build-surge-all.py"]
+    sources = sorted((root / "domains").glob("*.list"))
+    if not sources:
+        raise SystemExit("В domains/ нет доменных списков")
+    sources.append(root / "surge/application.list")
+    sections = ["# Файл создан командой python3 scripts/build-surge-all.py"]
     for path in sources:
         rules = path.read_text(encoding="utf-8").strip()
-        sections.append(f"# {path.name}\n{rules}")
+        sections.append(f"# {path.relative_to(root)}\n{rules}")
     return "\n\n".join(sections) + "\n"
 
 

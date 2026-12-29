@@ -1,6 +1,6 @@
-# Сборка из тематических списков Surge. Обновить командой python3 scripts/build-surge-all.py
+# Файл создан командой python3 scripts/build-surge-all.py
 
-# ai.list
+# domains/ai.list
 DOMAIN-SUFFIX,kimi.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chatgpt.com
@@ -73,11 +73,11 @@ DOMAIN-SUFFIX,stability.ai
 DOMAIN-SUFFIX,suno.com
 DOMAIN-SUFFIX,udio.com
 
-# cad.list
+# domains/cad.list
 DOMAIN-SUFFIX,autodesk.com
 DOMAIN-SUFFIX,autodesk.net
 
-# development.list
+# domains/development.list
 DOMAIN-SUFFIX,jetbrains.com
 DOMAIN-SUFFIX,datadoghq.com
 DOMAIN-SUFFIX,godotengine.org
@@ -88,7 +88,7 @@ DOMAIN,daisyui.com
 DOMAIN-SUFFIX,djangopackages.org
 DOMAIN-SUFFIX,django-ninja.dev
 
-# google.list
+# domains/google.list
 # Сервисы Google
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,doubleclick.net
@@ -109,18 +109,18 @@ DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-SUFFIX,ggpht.com
 
-# hosting.list
+# domains/hosting.list
 DOMAIN-SUFFIX,vultr.com
 DOMAIN-SUFFIX,ionos.com
 DOMAIN-SUFFIX,contabo.com
 DOMAIN-SUFFIX,ishosting.com
 
-# payments.list
+# domains/payments.list
 DOMAIN-SUFFIX,stripecdn.com
 DOMAIN-SUFFIX,stripe.network
 DOMAIN-SUFFIX,stripe.com
 
-# services.list
+# domains/services.list
 DOMAIN-SUFFIX,orca.dev
 DOMAIN-SUFFIX,cloudfront.net
 DOMAIN-SUFFIX,cbtkyrgyzstan.com
@@ -131,11 +131,11 @@ DOMAIN-SUFFIX,cpcdp.com
 DOMAIN-SUFFIX,omtrdc.net
 DOMAIN-SUFFIX,quizlet.com
 
-# travel.list
+# domains/travel.list
 DOMAIN-SUFFIX,booking.com
 DOMAIN-SUFFIX,airbnb.com
 
-# applications.list
+# surge/application.list
 PROCESS-NAME,/Applications/AnyDesk.app/
 PROCESS-NAME,/Applications/ChatGPT.app/
 PROCESS-NAME,/*/Claude.app/*

@@ -1,71 +1,45 @@
-kimi.com
-openai.com
-chatgpt.com
+# Claude
+claude.ai
+claude.com
+claude.app
+anthropic.com
+claudeusercontent.com
+claudemcpcontent.com
+
+# Cursor
 cursor.com
 cursor.sh
-claude.ai
-claudeusercontent.com
-anthropic.com
+cursorapi.com
+cursor-cdn.com
+cursorvm.com
+=anysphere-binaries.s3.us-east-1.amazonaws.com
+=agent-stores.s3.us-east-1.amazonaws.com
+=agent-stores.s3.amazonaws.com
+=cursor.blob.core.windows.net
 
-# Домены ChatGPT и Claude
-claude.com
+# Grok
+grok.com
+x.ai
+grokusercontent.com
+grok-sandbox.com
+=groktpcontent.com
+=accounts.spacexsi.com
+=auth.grokipedia.com
+
+# ChatGPT
+chatgpt.com
+chatgpt.site
+openai.com
 oaistatic.com
 oaiusercontent.com
+oaistatsig.com
+=cdn.openaimerge.com
+=transceiver.api.openai.org
 
-# Чаты, поиск и ассистенты
-copilot.com
-=copilot.microsoft.com
-character.ai
-deepseek.com
-genspark.ai
-grok.com
-manus.im
-meta.ai
-minimax.io
-mistral.ai
-perplexity.ai
-poe.com
-qwen.ai
-x.ai
-z.ai
-
-# Инструменты разработки
-bolt.new
-codeium.com
-devin.ai
-githubcopilot.com
-=copilot-proxy.githubusercontent.com
-lovable.dev
-v0.app
-v0.dev
-windsurf.com
-
-# API и платформы моделей
-maas.aliyuncs.com
-cerebras.ai
-cohere.com
-deepinfra.com
-fireworks.ai
-groq.com
-huggingface.co
-openrouter.ai
-replicate.com
-replicate.delivery
-together.ai
-
-# Генерация изображений, видео и звука
-elevenlabs.io
-fal.ai
-fal.run
-ideogram.ai
-krea.ai
-leonardo.ai
-lumalabs.ai
-midjourney.com
-pika.art
-recraft.ai
-runway.com
-runwayml.com
-stability.ai
-suno.com
-udio.com
+# Gemini
+gemini.google.com
+=geminiweb-pa.clients6.google.com
+=gemini.app.google
+=generativelanguage.googleapis.com
+=cloudcode-pa.googleapis.com
+=cloudaicompanion.googleapis.com

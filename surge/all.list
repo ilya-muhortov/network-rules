@@ -1,77 +1,51 @@
 # Файл создан командой python3 scripts/build-surge-all.py
 
 # domains/ai.list
-DOMAIN-SUFFIX,kimi.com
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,chatgpt.com
+# Claude
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claudemcpcontent.com
+
+# Cursor
 DOMAIN-SUFFIX,cursor.com
 DOMAIN-SUFFIX,cursor.sh
-DOMAIN-SUFFIX,claude.ai
-DOMAIN-SUFFIX,claudeusercontent.com
-DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN,anysphere-binaries.s3.us-east-1.amazonaws.com
+DOMAIN,agent-stores.s3.us-east-1.amazonaws.com
+DOMAIN,agent-stores.s3.amazonaws.com
+DOMAIN,cursor.blob.core.windows.net
 
-# Домены ChatGPT и Claude
-DOMAIN-SUFFIX,claude.com
+# Grok
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,grok-sandbox.com
+DOMAIN,groktpcontent.com
+DOMAIN,accounts.spacexsi.com
+DOMAIN,auth.grokipedia.com
+
+# ChatGPT
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,chatgpt.site
+DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,oaistatic.com
 DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN,cdn.openaimerge.com
+DOMAIN,transceiver.api.openai.org
 
-# Чаты, поиск и ассистенты
-DOMAIN-SUFFIX,copilot.com
-DOMAIN,copilot.microsoft.com
-DOMAIN-SUFFIX,character.ai
-DOMAIN-SUFFIX,deepseek.com
-DOMAIN-SUFFIX,genspark.ai
-DOMAIN-SUFFIX,grok.com
-DOMAIN-SUFFIX,manus.im
-DOMAIN-SUFFIX,meta.ai
-DOMAIN-SUFFIX,minimax.io
-DOMAIN-SUFFIX,mistral.ai
-DOMAIN-SUFFIX,perplexity.ai
-DOMAIN-SUFFIX,poe.com
-DOMAIN-SUFFIX,qwen.ai
-DOMAIN-SUFFIX,x.ai
-DOMAIN-SUFFIX,z.ai
-
-# Инструменты разработки
-DOMAIN-SUFFIX,bolt.new
-DOMAIN-SUFFIX,codeium.com
-DOMAIN-SUFFIX,devin.ai
-DOMAIN-SUFFIX,githubcopilot.com
-DOMAIN,copilot-proxy.githubusercontent.com
-DOMAIN-SUFFIX,lovable.dev
-DOMAIN-SUFFIX,v0.app
-DOMAIN-SUFFIX,v0.dev
-DOMAIN-SUFFIX,windsurf.com
-
-# API и платформы моделей
-DOMAIN-SUFFIX,maas.aliyuncs.com
-DOMAIN-SUFFIX,cerebras.ai
-DOMAIN-SUFFIX,cohere.com
-DOMAIN-SUFFIX,deepinfra.com
-DOMAIN-SUFFIX,fireworks.ai
-DOMAIN-SUFFIX,groq.com
-DOMAIN-SUFFIX,huggingface.co
-DOMAIN-SUFFIX,openrouter.ai
-DOMAIN-SUFFIX,replicate.com
-DOMAIN-SUFFIX,replicate.delivery
-DOMAIN-SUFFIX,together.ai
-
-# Генерация изображений, видео и звука
-DOMAIN-SUFFIX,elevenlabs.io
-DOMAIN-SUFFIX,fal.ai
-DOMAIN-SUFFIX,fal.run
-DOMAIN-SUFFIX,ideogram.ai
-DOMAIN-SUFFIX,krea.ai
-DOMAIN-SUFFIX,leonardo.ai
-DOMAIN-SUFFIX,lumalabs.ai
-DOMAIN-SUFFIX,midjourney.com
-DOMAIN-SUFFIX,pika.art
-DOMAIN-SUFFIX,recraft.ai
-DOMAIN-SUFFIX,runway.com
-DOMAIN-SUFFIX,runwayml.com
-DOMAIN-SUFFIX,stability.ai
-DOMAIN-SUFFIX,suno.com
-DOMAIN-SUFFIX,udio.com
+# Gemini
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,gemini.app.google
+DOMAIN,generativelanguage.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,cloudaicompanion.googleapis.com
 
 # domains/cad.list
 DOMAIN-SUFFIX,autodesk.com
@@ -95,12 +69,13 @@ DOMAIN-SUFFIX,doubleclick.net
 DOMAIN-SUFFIX,content-autofill.googleapis.com
 DOMAIN-SUFFIX,drivefrontend-pa.googleapis.com
 
-# Gemini, NotebookLM и Google AI Studio
-DOMAIN,gemini.google.com
+# NotebookLM и Google AI Studio
 DOMAIN,notebook.google.com
 DOMAIN,notebooklm.google.com
 DOMAIN-SUFFIX,aistudio.google.com
-DOMAIN,generativelanguage.googleapis.com
+DOMAIN,alkalimakersuite-pa.clients6.google.com
+DOMAIN,alkalimakersuiteapplets.pa.clients6.google.com
+DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
 
 # YouTube
 DOMAIN-SUFFIX,youtube.com
@@ -126,10 +101,13 @@ DOMAIN-SUFFIX,cloudfront.net
 DOMAIN-SUFFIX,cbtkyrgyzstan.com
 DOMAIN-SUFFIX,seafile.com
 DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN,challenges.cloudflare.com
 DOMAIN-SUFFIX,hubspot.com
 DOMAIN-SUFFIX,cpcdp.com
 DOMAIN-SUFFIX,omtrdc.net
 DOMAIN-SUFFIX,quizlet.com
+DOMAIN-SUFFIX,nssurge.com
+DOMAIN-SUFFIX,surge-activation.com
 
 # domains/travel.list
 DOMAIN-SUFFIX,booking.com

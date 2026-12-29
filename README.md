@@ -4,11 +4,11 @@
 
 | Список | Что в нём | Где используется |
 | --- | --- | --- |
-| [ai.list](domains/ai.list) | ИИ-сервисы, API и хранилища файлов | Surge и MikroTik |
+| [ai.list](domains/ai.list) | Claude, Cursor, Grok, ChatGPT и Gemini | Surge и MikroTik |
 | [cad.list](domains/cad.list) | Системы автоматизированного проектирования (Autodesk) | Surge и MikroTik |
 | [development.list](domains/development.list) | Инструменты разработки, документация и мониторинг | Surge и MikroTik |
 | [extra.list](domains/extra.list) | Дополнительные домены роутера | Только MikroTik |
-| [google.list](domains/google.list) | Сервисы Google, включая Gemini, NotebookLM, AI Studio и YouTube | Surge и MikroTik |
+| [google.list](domains/google.list) | Сервисы Google, включая NotebookLM, AI Studio и YouTube | Surge и MikroTik |
 | [hosting.list](domains/hosting.list) | Хостинг-провайдеры и VPS | Surge и MikroTik |
 | [payments.list](domains/payments.list) | Платёжные сервисы | Surge и MikroTik |
 | [services.list](domains/services.list) | Медиа, CDN, аналитика и другие сервисы | Surge и MikroTik |
@@ -23,8 +23,8 @@
 
 | Запись в списке | Что совпадает | В `surge/all.list` | В RouterOS |
 | --- | --- | --- | --- |
-| `openai.com` | Домен и все поддомены | `DOMAIN-SUFFIX,openai.com` | `match-subdomain=yes` |
-| `=gemini.google.com` | Только этот хост | `DOMAIN,gemini.google.com` | `match-subdomain=no` |
+| `gemini.google.com` | Домен и все поддомены, включая `enterprise.gemini.google.com` | `DOMAIN-SUFFIX,gemini.google.com` | `match-subdomain=yes` |
+| `=generativelanguage.googleapis.com` | Только этот хост | `DOMAIN,generativelanguage.googleapis.com` | `match-subdomain=no` |
 
 - [domains/extra.list](domains/extra.list) читает только MikroTik. Сборка проверяет этот файл на ошибки и повторы, но исключает его из `surge/all.list`.
 - Новый файл `domains/*.list` попадёт в общую сборку Surge автоматически. Для MikroTik добавьте путь в `ruleFiles` в скрипте и обновите его на роутере.
